@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f7f8fc;
+     font-family: "Cabin", sans-serif;
+}
+#menu{
+    padding: 4em 6em 4em 6em;
+     width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+ul{ 
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+li{ 
+    list-style: none;
+}
+button{ background-color: #372765;
+padding: 1em;
+border-radius: 5px;
+color: white;
+border: none;}
+
+#banner{
+    padding: 4em 6em 4em 6em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.caja-izq{ 
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+   flex: 50;
+    gap: 1.5em;
+
+}
+.tip{
+    background-color: #372765;
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    width:65% !important;
+    padding: 0.5em 0;
+}
+
+.caja-izq p{
+   
+    width: 80%;
+    font-size: 20px;
+}
+
+
+.caja-izq h1{
+    color: #372765;
+    width: 80%;
+    font-size: 52px;
+}
+
+.caja-der{ 
+    text-align: center;
+    flex: 50;
+}
+.img-banner{
+     width: 60%;
+    }
+input{
+    height: 40px;
+    color: gray;
+    border-radius: 5px;
+    border: solid gray 1px;
+    padding: 1em;
+    width: 30%;
+    }
+footer{
+    padding: 4em 6em 4em 6em;
+   display: flex;
+   flex-direction: column;
+}
+a{color: white;}
